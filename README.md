@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Abdelrahman Aboelyazeed</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Full+Stack+Engineer;AI+Automation+Engineer;Building+useful+software+and+smarter+workflows" alt="Full Stack Engineer · AI Automation Engineer · Building useful software and smarter workflows" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Senior+Software+Developer;AI+%26+Automation+Engineer;Full-Stack+Engineer;Building+AI-powered+software" alt="Senior Software Developer · AI &amp; Automation Engineer · Full-Stack Engineer · Building AI-powered software" />
 </p>
 
 <p align="center">
-  Cairo, Egypt 🇪🇬 &nbsp;·&nbsp; 4+ years building software &nbsp;·&nbsp; Web, mobile &amp; automation
+  Cairo, Egypt 🇪🇬 &nbsp;·&nbsp; 4+ years building software &nbsp;·&nbsp; R&amp;D, full-stack &amp; AI automation
 </p>
 
 <p align="center">
@@ -16,11 +16,12 @@
 </p>
 
 A little about me
-- ⚡ AI Automation Engineer at iSchool, connecting AI with everyday business workflows.
-- 💻 Building web applications, backend APIs, and real-time experiences with React, Next.js, TypeScript, and Node.js.
-- 🔗 Automating repetitive work with n8n, APIs, webhooks, and LLM integrations.
-- 🎓 Studying Computer Science at Cairo University.
+- ⚡ Senior R&D Software Developer at ZFP, building AI agents and automation tools for BIM and Revit workflows.
+- 💻 Building full-stack web and desktop applications, backend APIs, and real-time experiences with React, Next.js, TypeScript, and Node.js.
+- 🤖 Previously built AI automation at iSchool, handling 5,000+ comments and 1,000+ messages daily.
+- 🎓 Computer Science at Cairo University.
 - 🎥 Sharing what I learn about programming and AI on YouTube.
+
 <h2 align="center">Skills &amp; Tech Stack</h2>
 
 <h4 align="center">Languages</h4>
@@ -30,15 +31,15 @@ A little about me
 
 <h4 align="center">Frontend &amp; Apps</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,electron&amp;theme=dark" alt="React, Next.js, Tailwind CSS, Redux, Electron" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,materialui,electron,figma&amp;theme=dark" alt="React, Next.js, Tailwind CSS, Redux, Material UI, Electron, Figma" />
 </p>
-<p align="center"><sub>React Native · Responsive design · Arabic RTL support</sub></p>
+<p align="center"><sub>React Native (Expo) · Zustand · React Hook Form · Zod · Responsive design · Arabic RTL support</sub></p>
 
 <h4 align="center">Backend &amp; Databases</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,prisma,mongodb,redis&amp;theme=dark" alt="Node.js, Express, NestJS, PostgreSQL, Prisma, MongoDB, Redis" />
 </p>
-<p align="center"><sub>REST APIs · Socket.IO · Authentication · Payment integrations</sub></p>
+<p align="center"><sub>REST APIs · TypeORM · Socket.IO · WebSockets · Authentication · Payment integrations</sub></p>
 
 <h4 align="center">AI &amp; Automation</h4>
 <p align="center">
@@ -48,12 +49,13 @@ A little about me
   <img src="https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude" />
 </p>
-<p align="center"><sub>Workflow automation · Structured outputs · API integrations · Claude Code &amp; Codex</sub></p>
+<p align="center"><sub>AI agents · Workflow automation · LLM integrations · Structured outputs · Claude Code &amp; Codex</sub></p>
 
 <h4 align="center">Cloud &amp; Developer Tools</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,githubactions&amp;theme=dark" alt="AWS, Docker, Linux, Nginx, Git, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,githubactions,vercel&amp;theme=dark" alt="AWS, Docker, Linux, Nginx, Git, GitHub Actions, Vercel" />
 </p>
+<p align="center"><sub>Caddy · CI/CD · Jest · Vite · Turborepo</sub></p>
 
 <h3 align="center">GitHub Activity</h3>
 
